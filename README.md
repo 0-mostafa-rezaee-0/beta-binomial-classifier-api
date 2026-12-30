@@ -1,11 +1,3 @@
-## 🧰 How to Use This Template    
-
-Click the green **"Use this template"** button at the top of the page, then choose **"Create a new repository"**.   
-
-This will create your own copy of this project, which you can modify freely — no need to fork!   
-
----    
-
 <div align="center">
     <img src="assets/logo.png" alt="ML API with FastAPI and Docker" width="80%">
 </div>
@@ -473,3 +465,11 @@ Note: When working through VS Code, you're actually working inside the container
 # 6. For Additional Questions
 
 If you have any questions or suggestions, feel free to reach out to [Mostafa Rezaee](https://www.linkedin.com/in/mostafa-rezaee/) at Linkedin. You can also open an issue on the project repository.
+
+---
+
+## 🧰 How to Use This Template    
+
+Click the green **"Use this template"** button at the top of the page, then choose **"Create a new repository"**.   
+
+This will create your own copy of this project, which you can modify freely — no need to fork!   
